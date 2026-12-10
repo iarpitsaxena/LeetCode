@@ -4,10 +4,10 @@ class Solution {
         for(int i = 0;i < nums.length;i++){
             int value = target - nums[i];
             if(map.containsKey(value)){
-                return new int[]{i,map.get(value)};
+                return new int[]{map.get(value),i};
             }
-            map.put(nums[i],i);
+            map.put(nums[i], i);
         }
-        return null;
+        return new int[]{};
     }
 }
